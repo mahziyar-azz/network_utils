@@ -1,6 +1,6 @@
 # 🚀 Modern IPv4 Subnet Calculator
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 A modern, dark-themed, responsive web application built with **Python (Flask)** for calculating IPv4 subnet details.
 
